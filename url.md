@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://ganga--link--ghhzdp9sv8hk.code.run/i/w65pxyjvge.jpg" width="150" style="border-radius: 50%; border: 4px solid #4facfe; box-shadow: 0 0 15px #4facfe;" alt="winter project">
+  <img src="https://ganga--link--ghhzdp9sv8hk.code.run/i/he29gyyw7i.jpg" width="150" style="border-radius: 50%; border: 4px solid #4facfe; box-shadow: 0 0 15px #4facfe; object-fit: cover;" alt="winter project">
 </div>
 
 <br>
