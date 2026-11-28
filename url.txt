@@ -1,1 +1,10 @@
-http://sie.pterodactyl.cloud:2436
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="refresh" content="0; url=http://sie.pterodactyl.cloud:2436">
+    <title>Redirecting...</title>
+</head>
+<body>
+    <p>Mengalihkan ke panel... Jika tidak otomatis, <a href="http://sie.pterodactyl.cloud:2436">klik di sini</a>.</p>
+</body>
+</html>
