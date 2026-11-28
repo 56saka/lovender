@@ -4,37 +4,24 @@
 
 <br>
 
-# Winter Project
+<h1 align="center">Winter Project</h1>
+<p align="center"><i>«Build . Deploy . Scale .»</i></p>
 
-«Build . Deploy . Scale .»
-
-[![STARS](https://img.shields.io/badge/STARS-REPO%20NOT%20FOUND-red?style=for-the-badge&logo=github)](#)
-[![KINTAKA](https://img.shields.io/badge/KINTAKA-PROJECT-gray?style=for-the-badge)](#)
-[![DEVELOPER](https://img.shields.io/badge/DEVELOPER-HEYSAKA-gray?style=for-the-badge)](#)
+<div align="center">
+  <a href="http://sie.pterodactyl.cloud:2436" target="_blank">
+    <img src="https://img.shields.io/badge/OPEN_PANEL-MASUK_KESINI-blue?style=for-the-badge&logo=googlechrome&logoColor=white" width="400" height="60" alt="Open Panel">
+  </a>
+</div>
 
 ---
 
 ### ABOUT / TENTANG
-**English:** Winter Project is a developer-focused ecosystem built around hosting, automation, infrastructure, and digital solutions.  
-**Indonesia:** Winter Project adalah ekosistem yang berfokus pada developer, dibangun di sekitar hosting, otomatisasi, infrastruktur, dan solusi digital.
-
----
-
-### STACK / TEKNOLOGI
-**LANGUAGE:** JavaScript / Node.js  
-**RUNTIME:** Node.js  
-**HOSTING:** VPS / Cloud  
-**DATABASE:** JSON / API
+**English:** Winter Project is a specialized WhatsApp bug tool designed to test, crash, and break the security limits of WhatsApp accounts or groups.  
+**Indonesia:** Winter Project adalah *tools bug* WhatsApp khusus yang dirancang untuk menguji, *crash*, dan menembus batas keamanan akun atau grup WhatsApp.
 
 ---
 
 ### MENU & LINK
-
-<div align="center">
-  <a href="http://sie.pterodactyl.cloud:2436" target="_blank">
-    <img src="https://img.shields.io/badge/OPEN_PANEL-KLIK_DISINI_UNTUK_MASUK-blue?style=for-the-badge&logo=googlechrome&logoColor=white" width="500" height="70" alt="Open Panel">
-  </a>
-</div>
 
 <br>
 
@@ -51,7 +38,7 @@
 
 ### STATUS
 **SYSTEM ONLINE / SISTEM ONLINE**  
-**PROJECT ACTIVE / PROYEK AKTIF**  
+**BUGS ACTIVE / BUGS AKTIF**  
 **DEVELOPMENT CONTINUOUS / PENGEMBANGAN BERKELANJUTAN**
 
 ---
